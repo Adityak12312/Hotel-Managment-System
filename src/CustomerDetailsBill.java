@@ -18,7 +18,7 @@ import javax.swing.table.DefaultTableModel;
 
 /**
  *
- * @author Sudhir Kushwaha
+ * @author Aditya kulkarni
  */
 public class CustomerDetailsBill extends javax.swing.JFrame {
     static String idd;

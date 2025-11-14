@@ -6,7 +6,7 @@ package hotel.management.system;
 
 /**
  *
- * @author Sudhir Kushwaha
+ * @author Aditya kulkarni
  */
 public class HotelManagementSystem {
 

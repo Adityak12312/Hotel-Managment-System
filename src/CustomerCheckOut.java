@@ -19,7 +19,7 @@ import javax.swing.table.DefaultTableModel;
  */
 /**
  *
- * @author Sudhir Kushwaha
+ * @author Aditya kulkarni
  */
 public class CustomerCheckOut extends javax.swing.JFrame {
 int days;

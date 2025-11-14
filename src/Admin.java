@@ -17,7 +17,7 @@ import javax.swing.table.DefaultTableModel;
 
 /**
  *
- * @author Sudhir Kushwaha
+ * @author Aditya kulkarni
  */
 public class Admin extends javax.swing.JFrame {
 

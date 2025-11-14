@@ -14,7 +14,7 @@ import java.util.logging.Logger;
 
 /**
  *
- * @author Sudhir Kushwaha
+ * @author Aditya kulkarni
  */
 public class GenerateBill extends javax.swing.JFrame {
     

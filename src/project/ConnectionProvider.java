@@ -12,7 +12,7 @@ import java.util.logging.Logger;
 
 /**
  *
- * @author Sudhir Kushwaha
+ * @author Aditya kulkarni
  */
 public class ConnectionProvider {
     public static Connection getCon(){
